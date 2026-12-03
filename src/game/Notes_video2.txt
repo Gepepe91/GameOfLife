@@ -1,0 +1,37 @@
+What is a JFrame ?
+
+JFrame is a top-level window or container.
+
+One first naïve way of displaying a JFrame is creating a class that extends JFrame :
+
+class FrameOne extends JFrame {
+    
+    public FrameOne(){
+        initialize();
+    }
+
+    public void initialize(){
+        set...
+        set...
+        set...
+    }
+}
+
+then create a FrameOne object in MainWindow run() method --> all the methods of JFrame.
+
+The second way : creating a class JFrameTwo with a JFrame as an attribut :
+
+class JFrameTwo {
+
+    private JFrame = frame;
+
+    public JFrameTwo(){
+        initialize();
+    }
+
+    public void initialize(){
+        frame = new JFrame();
+        this.frame.set...
+        ...
+    }
+}
